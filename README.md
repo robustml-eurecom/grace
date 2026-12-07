@@ -230,6 +230,18 @@ pytest
 
 The tests build a synthetic corpus of balls. They need no download and no GPU.
 
+## Citation
+If you use GRACE, we kindly ask you to cite us:
+
+```bibtex
+@article{marciano2026retrieval,
+  title={Retrieval-Augmented Correction for Generalist Medical Image Segmentation},
+  author={Marcian{\`o}, Vincenzo and Zhang, Xiaoming and Antonelli, Michela and Ourselin, Sebastien and Zuluaga, Maria A},
+  journal={arXiv preprint arXiv:2611.23189},
+  year={2026}
+}
+```
+
 ## License
 
 MIT. See LICENSE.
