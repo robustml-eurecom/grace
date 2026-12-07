@@ -237,7 +237,7 @@ If you use GRACE, we kindly ask you to cite us:
 @article{marciano2026retrieval,
   title={Retrieval-Augmented Correction for Generalist Medical Image Segmentation},
   author={Marcian{\`o}, Vincenzo and Zhang, Xiaoming and Antonelli, Michela and Ourselin, Sebastien and Zuluaga, Maria A},
-  journal={arXiv preprint arXiv:2611.23189},
+  journal={Transactions on Machine Learning Research},
   year={2026}
 }
 ```
